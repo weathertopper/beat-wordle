@@ -1,5 +1,7 @@
 # Beat WORDLE
 
+**Note:** The word list is focused on English words.
+
 ## Running it
 
 ```
